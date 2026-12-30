@@ -2,7 +2,7 @@
 
 Which customers should get a retention offer, and what is that worth? Built on UCI Online Retail II.
 
-**Live app:** ADD LINK AFTER DEPLOYING
+**Live app:** https://shantanu-antbox-retention.streamlit.app
 
 ## Results at a glance
 
