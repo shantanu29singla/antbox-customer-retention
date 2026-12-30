@@ -1,0 +1,33 @@
+method,test_cutoff,policy,targeted,actually_left,cost,net_profit,roi_pct
+brief,2010-12-10,A. Recency,333,297,4995.00,-4995.00,-100.00
+brief,2010-12-10,B. Churn only,333,308,4995.00,-4962.82,-99.36
+brief,2010-12-10,C. Expected value,333,188,4995.00,20829.12,417.00
+brief,2010-12-10,"Extra: recency, recent spenders only",333,259,4995.00,4469.30,89.48
+brief,2011-03-11,A. Recency,333,281,4995.00,-4995.00,-100.00
+brief,2011-03-11,B. Churn only,333,285,4995.00,-4995.00,-100.00
+brief,2011-03-11,C. Expected value,333,128,4995.00,4112.77,82.34
+brief,2011-03-11,"Extra: recency, recent spenders only",333,170,4995.00,-747.77,-14.97
+brief,2011-06-10,A. Recency,333,290,4995.00,-4995.00,-100.00
+brief,2011-06-10,B. Churn only,333,288,4995.00,-4995.00,-100.00
+brief,2011-06-10,C. Expected value,333,130,4995.00,7756.68,155.29
+brief,2011-06-10,"Extra: recency, recent spenders only",333,207,4995.00,272.55,5.46
+brief,2011-09-10,A. Recency,333,239,4995.00,-4995.00,-100.00
+brief,2011-09-10,B. Churn only,333,251,4995.00,-4995.00,-100.00
+brief,2011-09-10,C. Expected value,333,109,4995.00,4082.75,81.74
+brief,2011-09-10,"Extra: recency, recent spenders only",333,150,4995.00,-1831.66,-36.67
+known_then,2010-12-10,A. Recency,333,297,4995.00,-4995.00,-100.00
+known_then,2010-12-10,B. Churn only,333,308,4995.00,-4957.10,-99.24
+known_then,2010-12-10,C. Expected value,333,187,4995.00,20767.39,415.76
+known_then,2010-12-10,"Extra: recency, recent spenders only",333,259,4995.00,4471.94,89.53
+known_then,2011-03-11,A. Recency,333,281,4995.00,-4995.00,-100.00
+known_then,2011-03-11,B. Churn only,333,285,4995.00,-4995.00,-100.00
+known_then,2011-03-11,C. Expected value,333,128,4995.00,4170.50,83.49
+known_then,2011-03-11,"Extra: recency, recent spenders only",333,170,4995.00,-738.66,-14.79
+known_then,2011-06-10,A. Recency,333,290,4995.00,-4995.00,-100.00
+known_then,2011-06-10,B. Churn only,333,290,4995.00,-4995.00,-100.00
+known_then,2011-06-10,C. Expected value,333,131,4995.00,7899.98,158.16
+known_then,2011-06-10,"Extra: recency, recent spenders only",333,207,4995.00,273.15,5.47
+known_then,2011-09-10,A. Recency,333,239,4995.00,-4995.00,-100.00
+known_then,2011-09-10,B. Churn only,333,251,4995.00,-4995.00,-100.00
+known_then,2011-09-10,C. Expected value,333,109,4995.00,4125.53,82.59
+known_then,2011-09-10,"Extra: recency, recent spenders only",333,150,4995.00,-1831.66,-36.67

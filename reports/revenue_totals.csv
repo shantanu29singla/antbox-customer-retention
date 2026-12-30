@@ -1,0 +1,6 @@
+measure,value
+Purchases,17124941.00
+Cancellations,713046.25
+Cancellations matched to a purchase,664389.37
+Cancellations with no matching purchase (not deducted),48656.88
+Retained revenue,16460551.63

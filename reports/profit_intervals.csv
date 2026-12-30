@@ -1,0 +1,21 @@
+test_cutoff,policy,net_profit,low_95,high_95
+2010-12-10,A. Recency,-4995,-4995,-4995
+2010-12-10,B. Churn only,-4963,-4985,-4915
+2010-12-10,C. Expected value,20829,16215,25206
+2010-12-10,"Extra: recency, recent spenders only",4469,2558,6831
+2010-12-10,C minus better of A and B,25792,21181,30166
+2011-03-11,A. Recency,-4995,-4995,-4995
+2011-03-11,B. Churn only,-4995,-4995,-4995
+2011-03-11,C. Expected value,4113,2543,5670
+2011-03-11,"Extra: recency, recent spenders only",-748,-1452,103
+2011-03-11,C minus better of A and B,9108,7538,10665
+2011-06-10,A. Recency,-4995,-4995,-4995
+2011-06-10,B. Churn only,-4995,-4995,-4995
+2011-06-10,C. Expected value,7757,4667,12408
+2011-06-10,"Extra: recency, recent spenders only",273,-612,1308
+2011-06-10,C minus better of A and B,12752,9662,17403
+2011-09-10,A. Recency,-4995,-4995,-4995
+2011-09-10,B. Churn only,-4995,-4995,-4995
+2011-09-10,C. Expected value,4083,2133,6121
+2011-09-10,"Extra: recency, recent spenders only",-1832,-2357,-1172
+2011-09-10,C minus better of A and B,9078,7128,11116

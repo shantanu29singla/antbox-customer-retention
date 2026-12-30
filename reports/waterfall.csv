@@ -1,0 +1,8 @@
+step,rows,revenue
+Raw rows,1067371,19287250.57
+Removed: Repeated in both sheets,-22523,-377488.45
+Removed: Missing Customer ID,-235287,-2566093.08
+"Removed: Not a product (fees, postage etc.)",-3652,68225.71
+Removed: Price is zero or negative,-61,-0.00
+Removed: Quantity and invoice type disagree,0,-0.00
+Clean sales and cancellations,805848,16411894.75

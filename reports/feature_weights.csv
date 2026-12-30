@@ -1,0 +1,10 @@
+feature,weight
+orders_365,-0.790
+spend_180,-0.254
+orders_90,-0.233
+tenure_days,0.085
+cancelled_180,-0.063
+recency_days,-0.059
+is_uk,0.054
+orders_180,-0.038
+spend_90,-0.019

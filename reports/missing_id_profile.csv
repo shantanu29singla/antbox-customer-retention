@@ -1,0 +1,7 @@
+measure,value
+Rows without an ID,235287.00
+Invoices they belong to,8752.00
+Invoices where the ID could be copied from another line,0.00
+Share of positive sales value %,15.10
+Of these rows: zero or negative price,5959.00
+Of these rows: negative quantity,4111.00

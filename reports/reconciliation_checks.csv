@@ -1,0 +1,4 @@
+check,left,right,difference
+Cancellations = matched + unmatched,713046.25,713046.25,0.00
+Purchases - matched = retained,16460551.63,16460551.63,0.00
+Customer table total = retained,16460551.63,16460551.63,0.00
